@@ -27,10 +27,12 @@ while IFS=, read -r prenom nom dept fonction; do
   pass="Az$(openssl rand -base64 12 | tr -d '/+=')9!"
   az ad user create --display-name "$prenom $nom" \
     --user-principal-name "$upn" --password "$pass" \
-    --force-change-password-next-sign-in true \
-    --job-title "$fonction" --department "$dept" -o none
-  gid=$(az ad group list --display-name "$dept" --query '[0].id' -o tsv)
+    --force-change-password-next-sign-in true -o none
   uid=$(az ad user show --id "$upn" --query id -o tsv)
+  # Poste et departement : non gérés par "az ad user create", on passe par Microsoft Graph
+  az rest --method PATCH --url "https://graph.microsoft.com/v1.0/users/$uid" \
+    --body "{\"jobTitle\":\"$fonction\",\"department\":\"$dept\"}" -o none
+  gid=$(az ad group list --display-name "$dept" --query '[0].id' -o tsv)
   az ad group member add --group "$gid" --member-id "$uid"
   echo "OK : $upn -> $dept"
 done < <(tail -n +2 "$CSV" | tr -d '\r')
