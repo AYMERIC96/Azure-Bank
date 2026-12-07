@@ -1,0 +1,44 @@
+prenom,nom,departement,fonction
+Armand,Mbarga,DirectionGenerale,Directeur General
+Esther,Nkono,DirectionGenerale,Secretaire de direction
+Brenda,Tamba,Accueil,Hotesse accueil
+Yannick,Fouda,Accueil,Agent accueil
+Sophie,Kamga,RH,Directrice des ressources humaines
+Gilbert,Manga,RH,Responsable recrutement
+Aline,Ndzana,RH,Chargee de recrutement
+Herve,Biloa,RH,Gestionnaire de paie
+Mireille,Eyenga,RH,Gestionnaire de paie
+Joel,Ebogo,RH,Charge de formation
+Flore,Abega,RH,Chargee des relations sociales
+Roland,Tsala,RH,Assistant RH
+Patricia,Nana,RH,Assistante RH
+Diane,Fokou,Marketing,Directrice marketing
+Cedric,Kouam,Marketing,Responsable communication digitale
+Laure,Mbassi,Marketing,Community manager
+Steve,Tagne,Marketing,Charge etudes de marche
+Estelle,Onana,Marketing,Graphiste
+Boris,Kenfack,Marketing,Charge de partenariats
+Vanessa,Njoya,Marketing,Chef de produit epargne
+Franck,Lekane,Marketing,Chef de produit credit
+Odette,Mbia,Marketing,Chargee des campagnes
+Thierry,Nzogue,Marketing,Analyste marketing
+Jean,Essomba,Comptabilite,Directeur financier
+Nadia,Ateba,Comptabilite,Chef comptable
+Prosper,Mekongo,Comptabilite,Comptable general
+Rachel,Tchinda,Comptabilite,Comptable clients
+Alain,Wouamba,Comptabilite,Comptable fournisseurs
+Christelle,Bella,Comptabilite,Controleuse de gestion
+Hugues,Zambo,Comptabilite,Auditeur interne
+Ines,Ntamack,Comptabilite,Chargee de tresorerie
+Serge,Ekambi,Comptabilite,Charge de reporting financier
+Lydie,Ondoa,Comptabilite,Assistante comptable
+Marc,Tchoua,Technique,Directeur technique
+Lea,Fotso,Technique,Ingenieure reseau
+Kevin,Atangana,Technique,Administrateur systemes
+Sandrine,Mballa,Technique,Administratrice bases de donnees
+Patrick,Yondo,Technique,Ingenieur cloud
+Judith,Nsangou,Technique,Ingenieure DevOps
+Eric,Nguema,Technique,Developpeur backend
+Carine,Mvondo,Technique,Developpeuse frontend
+David,Owona,Technique,Responsable securite informatique
+Fabrice,Ebelle,Technique,Technicien support
