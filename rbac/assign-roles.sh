@@ -6,7 +6,7 @@ LOCATION="francecentral"
 SUB_ID=$(az account show --query id -o tsv)
 echo "Abonnement : $SUB_ID"
 
-while IFS=, read -r groupe role rg; do
+while IFS=, read -r groupe role rg <&3 || [ -n "${groupe:-}" ]; do
   # 1. Groupe de ressources (cree s'il n'existe pas)
   if [ "$(az group exists --name "$rg")" = "false" ]; then
     az group create --name "$rg" --location "$LOCATION" \
@@ -32,4 +32,4 @@ while IFS=, read -r groupe role rg; do
       --assignee-principal-type Group --role "$role" --scope "$scope" -o none
     echo "OK : $groupe -> $role sur $rg"
   fi
-done < <(tail -n +2 "$CSV" | tr -d '\r')
+done 3< <(tail -n +2 "$CSV" | tr -d '\r')
