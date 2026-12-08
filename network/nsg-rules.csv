@@ -1,0 +1,7 @@
+nsg,name,priority,direction,source,port,protocol,access
+nsg-web,Allow-HTTP-Inbound,100,Inbound,Internet,80,Tcp,Allow
+nsg-web,Allow-HTTPS-Inbound,110,Inbound,Internet,443,Tcp,Allow
+nsg-app,Allow-Web-To-App,100,Inbound,10.0.1.0/24,8080,Tcp,Allow
+nsg-app,Deny-Vnet-Inbound,4000,Inbound,VirtualNetwork,*,*,Deny
+nsg-data,Allow-App-To-Data,100,Inbound,10.0.2.0/24,1433,Tcp,Allow
+nsg-data,Deny-Vnet-Inbound,4000,Inbound,VirtualNetwork,*,*,Deny
