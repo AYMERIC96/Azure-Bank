@@ -1,0 +1,4 @@
+name,prefix,nsg
+snet-web,10.0.1.0/24,nsg-web
+snet-app,10.0.2.0/24,nsg-app
+snet-data,10.0.3.0/24,nsg-data
