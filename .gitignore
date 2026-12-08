@@ -1,0 +1,24 @@
+# Secrets (ne jamais commiter)
+.env
+*.env
+*.pem
+*.key
+*.pfx
+secrets/
+
+# Azure CLI local
+.azure/
+
+# Terraform (au cas où on l'utilise plus tard)
+.terraform/
+*.tfstate
+*.tfstate.*
+
+# Système et éditeur
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Fichiers temporaires
+*.log
+output/
